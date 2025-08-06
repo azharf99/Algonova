@@ -1,0 +1,7 @@
+python -m venv "ketik_nama_folder_env_yang_kamu_suka"
+
+Contoh: python -m venv algoenv
+
+pip install -r requirements.txt
+
+pip list
